@@ -1,0 +1,65 @@
+{
+  "title": "Dominykas",
+  "description": "2026-02-15",
+  "background": "https://64.media.tumblr.com/f5970cb67ead9ade8d4333ae3c52f13e/36869baedc16dbae-e8/s1280x1920/9c6ec0f16eb4811e0e7ac4c28828bfbfef93ee09.gifv",
+  "thumbnail": "https://i.redd.it/ug1vygtvmad31.jpg",
+  "games": [
+    {
+      "title": "Mortal Kombat 4",
+      "platform": "Nintendo 64",
+      "description": "Classic 2D/3D fighting action with fatalities and iconic characters.",
+      "url": "https://dl.dropboxusercontent.com/s/zunen2szs4jyxwh39a9qj/Mortal-Kombat-4-Europe.zip",
+      "icon": "https://images.nintendolife.com/e233235a0dcee/mortal-kombat-4-cover.cover_large.jpg",
+      "categories": ["fighting"]
+    },
+    {
+      "title": "Beetle Adventure Racing",
+      "platform": "Nintendo 64",
+      "description": "Fun and quirky beetle racing game with power-ups and fast tracks.",
+      "url": "https://dl.dropboxusercontent.com/s/1d5xwq3yyvh5608hemrhu/Beetle-Adventure-Racing-Europe-En-Fr-De.zip",
+      "icon": "https://upload.wikimedia.org/wikipedia/en/b/b4/BAR_gamebox.PNG",
+      "categories": ["racing"]
+    },
+    {
+      "title": "1080° Snowboarding",
+      "platform": "Nintendo 64",
+      "description": "High-speed snowboarding challenges with tricks, jumps, and downhill racing.",
+      "url": "https://dl.dropboxusercontent.com/s/xinuh5cm9s1g65ffvj0ct/1080-TenEighty-Snowboarding-Europe-En-Ja-Fr-De.zip",
+      "icon": "https://www.justpushstart.com/wp-content/uploads/2018/01/maxresdefault-67.jpg",
+      "categories": ["sports", "snowboarding"]
+    },
+    {
+      "title": "Mario Kart 64",
+      "platform": "Nintendo 64",
+      "description": "Iconic kart racing with favorite Nintendo characters and chaotic multiplayer fun.",
+      "url": "https://dl.dropboxusercontent.com/s/a68zf7j4b8lja7iqo0187/Mario-Kart-64-Europe.zip",
+      "icon": "https://m.media-amazon.com/images/M/MV5BOTljNDc5MDctNzBkOS00MzkzLThjNzAtZmZmOWQyY2Y1Zjk3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+      "categories": ["racing"]
+    },
+    {
+      "title": "Super Smash Bros.",
+      "platform": "Nintendo 64",
+      "description": "Party brawler featuring Nintendo characters in chaotic and fun arenas.",
+      "url": "https://dl.dropboxusercontent.com/s/snrt72wad4wqo0unrrk5h/Super-Smash-Bros.-Europe-En-Fr-De.zip",
+      "icon": "https://upload.wikimedia.org/wikipedia/en/4/42/Supersmashbox.jpg",
+      "categories": ["fighting", "party"]
+    },
+    {
+      "title": "Gran Turismo 2",
+      "platform": "PlayStation 1",
+      "description": "The ultimate driving simulator with hundreds of cars and tracks.",
+      "url": "https://dl.dropboxusercontent.com/s/iu0vlbi17mbtq5spdiuaa/Gran-Turismo-2-Europe-EnFrDeEsIt-Disc-2-Gran-Turismo-Mode.zip",
+      "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0XzNxk-e1VSx35hfHLxrfBhOWShWaLX4ATA&s",
+      "categories": ["racing", "simulation"]
+    },
+    {
+      "title": "Need for Speed: V-Rally 2",
+      "platform": "PlayStation 1",
+      "description": "Off-road rally racing with dynamic weather and challenging courses.",
+      "url": "https://dl.dropboxusercontent.com/s/cahuf19yd54l8zojp8jmg/Need-for-Speed-V-Rally-2-USA.zip",
+      "icon": "https://m.media-amazon.com/images/I/710BVxAE5dL.jpg",
+      "categories": ["racing"]
+    }
+  ]
+}
+
